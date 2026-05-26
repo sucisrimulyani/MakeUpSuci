@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Up</title>
+    <style>
+    * {box-sizing: border-box;}    
+
+        body{
+            font-family: arial;
+            margin: 0;
+        }
+
+        header {
+            padding: 60px;
+            text-align: center;
+            background: palevioletred;
+            color: white;
+        }
+
+        .navbar {
+        display: flex;
+        background-color: rosybrown;
+        }
+
+        .navbar a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .navbar a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .kiri {
+            flex: 25%;
+            background-color: #f1f1f1;
+            padding: 20px;
+        }
+
+        .kanan {
+            flex: 25px;
+            background-color: #f1f1f1;
+            padding: 20px;
+        }
+
+        .main {
+            width: 50%;
+            background-color: white;
+            padding: 20px;
+        }
+
+        .fakeimg {
+        background-color: #aaa;
+        width: 100%;
+        padding: 20px;
+        text-align: center;
+        color: white;
+        }
+
+        footer {
+            padding: 20px;
+            text-align: center;
+            background-color: #ddd;
+        }
+
+        @media screen and (max-width: 700px) {
+            .container,.navbar {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1> Make Up</h1>
+        <p><b>Cantik, Ringan, Tahan lama</b></p>
+    </header>
+
+    <div class="navbar">
+        <a href="#">home</a>
+        <a href="#">profile</a>
+        <a href="#">sales</a>
+        <a href="#">promo</a>
+        </div>
+
+        <!---container-->
+        <div class="container">
+
+        <!--kiri-->
+        <div class="kiri">
+            <h2>tentang</h2>
+            <h5>make up</h5>
+
+        <img src="paketan.jpg" alt="header" style="width: 100%; height: 50%;">
+        </div>
+
+        <!--konten utama-->
+        <div class="main">
+            <h2> Cushion Make Over</h2>
+            <h5>Sangat cocok untuk jenis kulit kombinasi hingga berminyak</h5>
+            <img src="cushion.jpg" alt="header" style="max-width: 100%; height: 50%;">
+
+            <p>
+                Cushion Make Over adalah alas bedak cair dalam kemasan compact yang sangat populer di Indonesia. Produk ini dirancang dengan teknologi tinggi untuk memberikan hasil akhir flawless, tahan lama, serta memiliki perlindungan dari sinar matahari (UV).
+            </p>
+            <br>
+
+            <h2>lipstik make over</h2>
+            <h5>memberikan warna yang intens, menutupi warna bibir yang gelap, dan mempertegas bentuk bibir dengan hasil akhir yang presisi.</h5>
+            <img src="lipstik.jpg" alt="header" style="width: 100%; height: 50%;">
+
+            <p>Make Over adalah salah satu brand kosmetik lokal premium favorit yang dikenal dengan pigmentasi tinggi, hasil akhir tahan lama, dan formula yang nyaman.</p>
+
+        </div>
+        <div class="kanan">
+            <h2>promo</h2>
+            <h5>make up</h5>
+            <img src="paketan.jpg" alt="header" style="width: 130%; height: 20%;">
+        </div>
+
+        </div>
+
+    <!--footer-->
+    <footer>
+        &copy;2026.Make Up. all right reserved.
+    </footer>
+</body>
+</html>
